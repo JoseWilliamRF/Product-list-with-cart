@@ -32,8 +32,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Cole aqui o link do seu Repositório no GitHub]
-- Live Site URL: [Cole aqui o link do seu site no Vercel ou GitHub Pages]
+- Solution URL: [https://github.com/JoseWilliamRF/Product-list-with-cart]
 
 ## My process
 
