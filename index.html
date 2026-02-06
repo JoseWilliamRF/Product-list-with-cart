@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>Product list with cart</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="left-column">
+        <h1 class="page-title">Desserts</h1>
+        <main id="product_card_list" class="product-card-list"></main>
+      </div>
+
+      <aside id="product_cart_list" class="product-cart-list">
+        <!-- <h2 class="cart-title">Your Cart (0)</h2>
+
+        <div class="cart-item">
+          <p class="item-name">Classic Tiramisu</p>
+          <div class="item-info">
+            <div class="cart-info">
+              <span class="item-qtd">1x</span>
+              <span class="item-price">@5.50</span>
+              <span class="item-total">$5.50</span>
+            </div>
+            <button class="remove-item">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="10"
+                height="10"
+                fill="none"
+                viewBox="0 0 10 10"
+              >
+                <path
+                  fill="#CAAFA7"
+                  d="M8.375 9.375 5 6 1.625 9.375l-1-1L4 5 .625 1.625l1-1L5 4 8.375.625l1 1L6 5l3.375 3.375-1 1Z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="cart-item">
+          <p class="item-name">Vanilla Bean Crème Brûlée</p>
+          <div class="item-info">
+            <div class="cart-info">
+              <span class="item-qtd">4x</span>
+              <span class="item-price">@7.00</span>
+              <span class="item-total">$28.50</span>
+            </div>
+            <button class="remove-item">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="10"
+                height="10"
+                fill="none"
+                viewBox="0 0 10 10"
+              >
+                <path
+                  fill="#CAAFA7"
+                  d="M8.375 9.375 5 6 1.625 9.375l-1-1L4 5 .625 1.625l1-1L5 4 8.375.625l1 1L6 5l3.375 3.375-1 1Z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="cart-item">
+          <p class="item-name">Vanilla Panna Cotta</p>
+          <div class="item-info">
+            <div class="cart-info">
+              <span class="item-qtd">2x</span>
+              <span class="item-price">@6.50</span>
+              <span class="item-total">$13.00</span>
+            </div>
+            <button class="remove-item">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="10"
+                height="10"
+                fill="none"
+                viewBox="0 0 10 10"
+              >
+                <path
+                  fill="#CAAFA7"
+                  d="M8.375 9.375 5 6 1.625 9.375l-1-1L4 5 .625 1.625l1-1L5 4 8.375.625l1 1L6 5l3.375 3.375-1 1Z"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="cart-footer">
+          <div class="order-total">
+            <span class="text-total">Order Total</span>
+            <span class="price-total">$46.50</span>
+          </div>
+
+          <div class="carbon-neutral">
+            <img src="./assets/images/icon-carbon-neutral.svg" alt="tree" />
+            <p>This is a <strong>carbon-neutral</strong> delivery</p>
+          </div>
+
+          <button class="btn-confirm-order">Confirm Order</button>
+        </div>
+
+        <div class="empty-cart-message">
+          <img
+            src="./assets/images/illustration-empty-cart.svg"
+            alt="Bolo triste"
+          />
+          <p>Your added items will appear here</p>
+        </div> -->
+      </aside>
+    </div>
+
+    <div id="modal-confirmacao" class="modal-overlay hidden">
+      <div class="modal-content">
+        <img src="./assets/images/icon-order-confirmed.svg" alt="Check" />
+        <h2>Order Confirmed</h2>
+        <p>We hope you enjoy your food!</p>
+
+        <button id="btn-new-order">Start New Order</button>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
